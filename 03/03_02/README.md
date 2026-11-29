@@ -28,13 +28,437 @@ Input:
 ```
 Geef aantal graden Celcius: 5
 Geef aantal graden Fahrenheit: 
-Geef een tijdstip: 22/11/2022 12:30
+Geef een tijdstip: 20/11/2022 12:30
 ```
 
 Output:
 ```
-Meting
-------
-
 Op 20/11/2022 12:30 werd er 5 graden Celsius en 41 graden Fahrenheit gemeten.
 ```
+
+## Fuzz Test Cases
+
+Below are the automatically generated input/output expectations.
+
+---
+
+### Case 1
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 5,5
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2023-01-01T12:00:00
+Op 01/01/2023 12:00:00 werd er 55 graden Celsius en 131 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+5,5
+
+2023-01-01T12:00:00
+```
+
+**Expected Output:**
+
+```
+Op 01/01/2023 12:00:00 werd er 55 graden Celsius en 131 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 2
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 20
+Geef aantal graden Fahrenheit: 32
+Geef een tijdstip: 2023-01-01T12:00:00
+Op 01/01/2023 12:00:00 werd er 20 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+20
+32
+2023-01-01T12:00:00
+```
+
+**Expected Output:**
+
+```
+Op 01/01/2023 12:00:00 werd er 20 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 3
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 100
+Geef aantal graden Fahrenheit: 32
+Geef een tijdstip: 2023-01-01T12:00:00
+Op 01/01/2023 12:00:00 werd er 100 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+100
+32
+2023-01-01T12:00:00
+```
+
+**Expected Output:**
+
+```
+Op 01/01/2023 12:00:00 werd er 100 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 4
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 100
+Geef aantal graden Fahrenheit: 212
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er 100 graden Celsius en 212 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+100
+212
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er 100 graden Celsius en 212 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 5
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: 0
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er 0 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+0
+
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er 0 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 6
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: 0
+Geef aantal graden Fahrenheit: 0
+Geef een tijdstip: 2023-01-01T12:00:00
+Op 01/01/2023 12:00:00 werd er 0 graden Celsius en 0 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+0
+0
+2023-01-01T12:00:00
+```
+
+**Expected Output:**
+
+```
+Op 01/01/2023 12:00:00 werd er 0 graden Celsius en 0 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 7
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: 5
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er 5 graden Celsius en 41 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+5
+
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er 5 graden Celsius en 41 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 8
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: -0,5
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 
+Op 29/11/2026 15:59:22 werd er -5 graden Celsius en 23 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+-0,5
+
+
+```
+
+**Expected Output:**
+
+```
+Op 29/11/2026 15:59:22 werd er -5 graden Celsius en 23 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 9
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: 20
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er 20 graden Celsius en 68 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+20
+
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er 20 graden Celsius en 68 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 10
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: 5
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 
+Op 29/11/2026 15:59:22 werd er 5 graden Celsius en 41 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+5
+
+
+```
+
+**Expected Output:**
+
+```
+Op 29/11/2026 15:59:22 werd er 5 graden Celsius en 41 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 11
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: -40
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er -40 graden Celsius en -40 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+-40
+
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er -40 graden Celsius en -40 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 12
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 100
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er 100 graden Celsius en 212 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+100
+
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er 100 graden Celsius en 212 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 13
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 0
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 2022-11-22T12:30:00
+Op 22/11/2022 12:30:00 werd er 0 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+0
+
+2022-11-22T12:30:00
+```
+
+**Expected Output:**
+
+```
+Op 22/11/2022 12:30:00 werd er 0 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 14
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: geen getal
+Geef aantal graden Celsius: 0
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 
+Op 29/11/2026 15:59:23 werd er 0 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+geen getal
+0
+
+
+```
+
+**Expected Output:**
+
+```
+Op 29/11/2026 15:59:23 werd er 0 graden Celsius en 32 graden Fahrenheit gemeten.
+```
+
+---
+
+### Case 15
+
+**Complete console output:**
+
+```
+Geef aantal graden Celsius: 5,5
+Geef aantal graden Fahrenheit: 
+Geef een tijdstip: 
+Op 29/11/2026 15:59:23 werd er 55 graden Celsius en 131 graden Fahrenheit gemeten.
+```
+
+**Input:**
+
+```
+5,5
+
+
+```
+
+**Expected Output:**
+
+```
+Op 29/11/2026 15:59:23 werd er 55 graden Celsius en 131 graden Fahrenheit gemeten.
+```
+
+---

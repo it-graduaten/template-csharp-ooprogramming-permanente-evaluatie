@@ -81,3 +81,386 @@ Dries Hendriks (12)
 Charlotte Van Leeuwen (4)
 Sara Bos (1)
 ```
+
+## Fuzz Test Cases
+
+Below are the automatically generated input/output expectations.
+
+---
+
+### Case 1
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 1
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+**Input:**
+
+```
+1
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+---
+
+### Case 2
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 0
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+**Input:**
+
+```
+0
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+---
+
+### Case 3
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 2
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+**Input:**
+
+```
+2
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+---
+
+### Case 4
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 1
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+**Input:**
+
+```
+1
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+---
+
+### Case 5
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 0
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+**Input:**
+
+```
+0
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+---
+
+### Case 6
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 2
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+**Input:**
+
+```
+2
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+---
+
+### Case 7
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 0
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+**Input:**
+
+```
+0
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+---
+
+### Case 8
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 0
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+**Input:**
+
+```
+0
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+---
+
+### Case 9
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 0
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+**Input:**
+
+```
+0
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+---
+
+### Case 10
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 0
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+**Input:**
+
+```
+0
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas/nKoen Vermeulen/nVince Gijs/nGoedele Dekkers/nDries Hendriks/nCharlotte Van Leeuwen/nSara Bos/n
+```
+
+---
+
+### Case 11
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 1
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+**Input:**
+
+```
+1
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+---
+
+### Case 12
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: abc
+Geef een keuze: 1
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+**Input:**
+
+```
+abc
+1
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+---
+
+### Case 13
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 1
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+**Input:**
+
+```
+1
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+14/n15/n20/n8/n12/n4/n1/n
+```
+
+---
+
+### Case 14
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 2
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+**Input:**
+
+```
+2
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+---
+
+### Case 15
+
+**Complete console output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Geef een keuze: 2
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+**Input:**
+
+```
+2
+```
+
+**Expected Output:**
+
+```
+0 Studenten/n1 Scores/n2 Studenten met scores/n
+Jan klaas (14)/nKoen Vermeulen (15)/nVince Gijs (20)/nGoedele Dekkers (8)/nDries Hendriks (12)/nCharlotte Van Leeuwen (4)/nSara Bos (1)/n
+```
+
+---
