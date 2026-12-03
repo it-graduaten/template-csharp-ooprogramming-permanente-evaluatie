@@ -59,30 +59,30 @@ Below are the automatically generated input/output expectations.
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: Janssens
-Rijksregisternummer: 93.07.19-415.18
-IBAN: 979931544554
-Volledige naam: Amina Janssens
-Rijksregisternummer: 93.07.19-415.18 (ongeldig)
-IBAN: 979931544554 (ongeldig)
+Voornaam: Ruben
+Familienaam: Vissers
+Rijksregisternummer: 92.09.02-316.55
+IBAN: 979931544555
+Volledige naam: Ruben Vissers
+Rijksregisternummer: 92.09.02-316.55 (ongeldig)
+IBAN: 979931544555 (geldig)
 ```
 
 **Input:**
 
 ```
-Amina
-Janssens
-93.07.19-415.18
-979931544554
+Ruben
+Vissers
+92.09.02-316.55
+979931544555
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Janssens
-93.07.19-415.18 (ongeldig)
-979931544554 (ongeldig)
+Volledige naam: Ruben Vissers
+92.09.02-316.55 (ongeldig)
+979931544555 (geldig)
 ```
 
 ---
@@ -92,34 +92,30 @@ Volledige naam: Amina Janssens
 **Complete console output:**
 
 ```
-Voornaam: 
-Voornaam: Amina
-Familienaam: 
-Familienaam: Peeters
-Rijksregisternummer: 93051822303
-IBAN: 123
-Volledige naam: Amina Peeters
-Rijksregisternummer: 93051822303 (geldig)
-IBAN: 123 (ongeldig)
+Voornaam: Marc
+Familienaam: Dierckx
+Rijksregisternummer: 92.09.02-316.55
+IBAN: 979931544554
+Volledige naam: Marc Dierckx
+Rijksregisternummer: 92.09.02-316.55 (ongeldig)
+IBAN: 979931544554 (ongeldig)
 ```
 
 **Input:**
 
 ```
-
-Amina
-
-Peeters
-93051822303
-123
+Marc
+Dierckx
+92.09.02-316.55
+979931544554
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Peeters
-93051822303 (geldig)
-123 (ongeldig)
+Volledige naam: Marc Dierckx
+92.09.02-316.55 (ongeldig)
+979931544554 (ongeldig)
 ```
 
 ---
@@ -129,30 +125,30 @@ Volledige naam: Amina Peeters
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: Janssens
-Rijksregisternummer: 92.09.02-316.55
-IBAN: 123
-Volledige naam: Amina Janssens
-Rijksregisternummer: 92.09.02-316.55 (ongeldig)
-IBAN: 123 (ongeldig)
+Voornaam: Martine
+Familienaam: De Winter
+Rijksregisternummer: 92.11.10-678.61
+IBAN: abcdefghijkl
+Volledige naam: Martine De Winter
+Rijksregisternummer: 92.11.10-678.61 (geldig)
+IBAN: abcdefghijkl (ongeldig)
 ```
 
 **Input:**
 
 ```
-Amina
-Janssens
-92.09.02-316.55
-123
+Martine
+De Winter
+92.11.10-678.61
+abcdefghijkl
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Janssens
-92.09.02-316.55 (ongeldig)
-123 (ongeldig)
+Volledige naam: Martine De Winter
+92.11.10-678.61 (geldig)
+abcdefghijkl (ongeldig)
 ```
 
 ---
@@ -162,32 +158,30 @@ Volledige naam: Amina Janssens
 **Complete console output:**
 
 ```
-Voornaam: Joeri
-Familienaam: 
-Familienaam: Lovelace
-Rijksregisternummer: 92.09.02-316.55
-IBAN: 979931544554
-Volledige naam: Joeri Lovelace
-Rijksregisternummer: 92.09.02-316.55 (ongeldig)
-IBAN: 979931544554 (ongeldig)
+Voornaam: Chantal
+Familienaam: De Decker
+Rijksregisternummer: 54.04.15-230.94
+IBAN: 123
+Volledige naam: Chantal De Decker
+Rijksregisternummer: 54.04.15-230.94 (geldig)
+IBAN: 123 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Joeri
-
-Lovelace
-92.09.02-316.55
-979931544554
+Chantal
+De Decker
+54.04.15-230.94
+123
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Joeri Lovelace
-92.09.02-316.55 (ongeldig)
-979931544554 (ongeldig)
+Volledige naam: Chantal De Decker
+54.04.15-230.94 (geldig)
+123 (ongeldig)
 ```
 
 ---
@@ -197,30 +191,30 @@ Volledige naam: Joeri Lovelace
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: Lovelace
-Rijksregisternummer: 93.05.18-223.03
-IBAN: 979-9315445-54
-Volledige naam: Amina Lovelace
-Rijksregisternummer: 93.05.18-223.03 (geldig)
-IBAN: 979-9315445-54 (ongeldig)
+Voornaam: Kristien
+Familienaam: Stroobants
+Rijksregisternummer: 93051822303
+IBAN: 979-9315445-55
+Volledige naam: Kristien Stroobants
+Rijksregisternummer: 93051822303 (geldig)
+IBAN: 979-9315445-55 (geldig)
 ```
 
 **Input:**
 
 ```
-Amina
-Lovelace
-93.05.18-223.03
-979-9315445-54
+Kristien
+Stroobants
+93051822303
+979-9315445-55
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Lovelace
-93.05.18-223.03 (geldig)
-979-9315445-54 (ongeldig)
+Volledige naam: Kristien Stroobants
+93051822303 (geldig)
+979-9315445-55 (geldig)
 ```
 
 ---
@@ -230,32 +224,30 @@ Volledige naam: Amina Lovelace
 **Complete console output:**
 
 ```
-Voornaam: Joeri
-Familienaam: Peeters
+Voornaam: Patrick
+Familienaam: Leysen
 Rijksregisternummer: 92.09.02-316.55
-IBAN: 
-IBAN: abcdefghijkl
-Volledige naam: Joeri Peeters
+IBAN: 979931544554
+Volledige naam: Patrick Leysen
 Rijksregisternummer: 92.09.02-316.55 (ongeldig)
-IBAN: abcdefghijkl (ongeldig)
+IBAN: 979931544554 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Joeri
-Peeters
+Patrick
+Leysen
 92.09.02-316.55
-
-abcdefghijkl
+979931544554
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Joeri Peeters
+Volledige naam: Patrick Leysen
 92.09.02-316.55 (ongeldig)
-abcdefghijkl (ongeldig)
+979931544554 (ongeldig)
 ```
 
 ---
@@ -265,30 +257,30 @@ abcdefghijkl (ongeldig)
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: Peeters
-Rijksregisternummer: 92.09.02-316.55
-IBAN: abcdefghijkl
-Volledige naam: Amina Peeters
-Rijksregisternummer: 92.09.02-316.55 (ongeldig)
-IBAN: abcdefghijkl (ongeldig)
+Voornaam: Evelien
+Familienaam: Claes
+Rijksregisternummer: 93.07.19-415.18
+IBAN: 979-9315445-54
+Volledige naam: Evelien Claes
+Rijksregisternummer: 93.07.19-415.18 (ongeldig)
+IBAN: 979-9315445-54 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Amina
-Peeters
-92.09.02-316.55
-abcdefghijkl
+Evelien
+Claes
+93.07.19-415.18
+979-9315445-54
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Peeters
-92.09.02-316.55 (ongeldig)
-abcdefghijkl (ongeldig)
+Volledige naam: Evelien Claes
+93.07.19-415.18 (ongeldig)
+979-9315445-54 (ongeldig)
 ```
 
 ---
@@ -298,30 +290,30 @@ abcdefghijkl (ongeldig)
 **Complete console output:**
 
 ```
-Voornaam: Noah
-Familienaam: Verlooy
-Rijksregisternummer: 92.09.02-316.55
-IBAN: abcdefghijkl
-Volledige naam: Noah Verlooy
-Rijksregisternummer: 92.09.02-316.55 (ongeldig)
-IBAN: abcdefghijkl (ongeldig)
+Voornaam: Maxim
+Familienaam: Vanneste
+Rijksregisternummer: 93.05.18-223.03
+IBAN: 123
+Volledige naam: Maxim Vanneste
+Rijksregisternummer: 93.05.18-223.03 (geldig)
+IBAN: 123 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Noah
-Verlooy
-92.09.02-316.55
-abcdefghijkl
+Maxim
+Vanneste
+93.05.18-223.03
+123
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Noah Verlooy
-92.09.02-316.55 (ongeldig)
-abcdefghijkl (ongeldig)
+Volledige naam: Maxim Vanneste
+93.05.18-223.03 (geldig)
+123 (ongeldig)
 ```
 
 ---
@@ -331,30 +323,30 @@ abcdefghijkl (ongeldig)
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: Janssens
-Rijksregisternummer: 54.04.15-230.94
-IBAN: 979-9315445-55
-Volledige naam: Amina Janssens
-Rijksregisternummer: 54.04.15-230.94 (geldig)
-IBAN: 979-9315445-55 (geldig)
+Voornaam: Olivia
+Familienaam: Maes
+Rijksregisternummer: 92.09.02-316.55
+IBAN: 979-9315445-54
+Volledige naam: Olivia Maes
+Rijksregisternummer: 92.09.02-316.55 (ongeldig)
+IBAN: 979-9315445-54 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Amina
-Janssens
-54.04.15-230.94
-979-9315445-55
+Olivia
+Maes
+92.09.02-316.55
+979-9315445-54
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Janssens
-54.04.15-230.94 (geldig)
-979-9315445-55 (geldig)
+Volledige naam: Olivia Maes
+92.09.02-316.55 (ongeldig)
+979-9315445-54 (ongeldig)
 ```
 
 ---
@@ -364,32 +356,30 @@ Volledige naam: Amina Janssens
 **Complete console output:**
 
 ```
-Voornaam: Sara
-Familienaam: Lovelace
-Rijksregisternummer: 92.09.02-316.55
-IBAN: 
-IBAN: abcdefghijkl
-Volledige naam: Sara Lovelace
-Rijksregisternummer: 92.09.02-316.55 (ongeldig)
-IBAN: abcdefghijkl (ongeldig)
+Voornaam: Camille
+Familienaam: Moerman
+Rijksregisternummer: 93.07.19-415.18
+IBAN: 979931544555
+Volledige naam: Camille Moerman
+Rijksregisternummer: 93.07.19-415.18 (ongeldig)
+IBAN: 979931544555 (geldig)
 ```
 
 **Input:**
 
 ```
-Sara
-Lovelace
-92.09.02-316.55
-
-abcdefghijkl
+Camille
+Moerman
+93.07.19-415.18
+979931544555
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Sara Lovelace
-92.09.02-316.55 (ongeldig)
-abcdefghijkl (ongeldig)
+Volledige naam: Camille Moerman
+93.07.19-415.18 (ongeldig)
+979931544555 (geldig)
 ```
 
 ---
@@ -399,12 +389,11 @@ abcdefghijkl (ongeldig)
 **Complete console output:**
 
 ```
-Voornaam: Noah
-Familienaam: Peeters
-Rijksregisternummer: 
+Voornaam: Paul
+Familienaam: Merckx
 Rijksregisternummer: 93.07.19-415.18
 IBAN: 123
-Volledige naam: Noah Peeters
+Volledige naam: Paul Merckx
 Rijksregisternummer: 93.07.19-415.18 (ongeldig)
 IBAN: 123 (ongeldig)
 ```
@@ -412,9 +401,8 @@ IBAN: 123 (ongeldig)
 **Input:**
 
 ```
-Noah
-Peeters
-
+Paul
+Merckx
 93.07.19-415.18
 123
 ```
@@ -422,7 +410,7 @@ Peeters
 **Expected Output:**
 
 ```
-Volledige naam: Noah Peeters
+Volledige naam: Paul Merckx
 93.07.19-415.18 (ongeldig)
 123 (ongeldig)
 ```
@@ -434,32 +422,30 @@ Volledige naam: Noah Peeters
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: 
-Familienaam: Janssens
+Voornaam: Wendy
+Familienaam: Thijs
 Rijksregisternummer: 93.07.19-415.18
-IBAN: 979931544554
-Volledige naam: Amina Janssens
+IBAN: 979-9315445-54
+Volledige naam: Wendy Thijs
 Rijksregisternummer: 93.07.19-415.18 (ongeldig)
-IBAN: 979931544554 (ongeldig)
+IBAN: 979-9315445-54 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Amina
-
-Janssens
+Wendy
+Thijs
 93.07.19-415.18
-979931544554
+979-9315445-54
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Janssens
+Volledige naam: Wendy Thijs
 93.07.19-415.18 (ongeldig)
-979931544554 (ongeldig)
+979-9315445-54 (ongeldig)
 ```
 
 ---
@@ -469,32 +455,30 @@ Volledige naam: Amina Janssens
 **Complete console output:**
 
 ```
-Voornaam: Amina
-Familienaam: Lovelace
-Rijksregisternummer: 
-Rijksregisternummer: 93.05.18-223.03
-IBAN: 979-9315445-54
-Volledige naam: Amina Lovelace
-Rijksregisternummer: 93.05.18-223.03 (geldig)
-IBAN: 979-9315445-54 (ongeldig)
+Voornaam: Sander
+Familienaam: Mahieu
+Rijksregisternummer: 123
+IBAN: 979931544554
+Volledige naam: Sander Mahieu
+Rijksregisternummer: 123 (ongeldig)
+IBAN: 979931544554 (ongeldig)
 ```
 
 **Input:**
 
 ```
-Amina
-Lovelace
-
-93.05.18-223.03
-979-9315445-54
+Sander
+Mahieu
+123
+979931544554
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Lovelace
-93.05.18-223.03 (geldig)
-979-9315445-54 (ongeldig)
+Volledige naam: Sander Mahieu
+123 (ongeldig)
+979931544554 (ongeldig)
 ```
 
 ---
@@ -504,30 +488,30 @@ Volledige naam: Amina Lovelace
 **Complete console output:**
 
 ```
-Voornaam: Sara
-Familienaam: Lovelace
-Rijksregisternummer: 123
-IBAN: 979-9315445-55
-Volledige naam: Sara Lovelace
-Rijksregisternummer: 123 (ongeldig)
-IBAN: 979-9315445-55 (geldig)
+Voornaam: Stefan
+Familienaam: De Smet
+Rijksregisternummer: 93.07.19-415.18
+IBAN: 979931544555
+Volledige naam: Stefan De Smet
+Rijksregisternummer: 93.07.19-415.18 (ongeldig)
+IBAN: 979931544555 (geldig)
 ```
 
 **Input:**
 
 ```
-Sara
-Lovelace
-123
-979-9315445-55
+Stefan
+De Smet
+93.07.19-415.18
+979931544555
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Sara Lovelace
-123 (ongeldig)
-979-9315445-55 (geldig)
+Volledige naam: Stefan De Smet
+93.07.19-415.18 (ongeldig)
+979931544555 (geldig)
 ```
 
 ---
@@ -537,30 +521,30 @@ Volledige naam: Sara Lovelace
 **Complete console output:**
 
 ```
-Voornaam: Amina
+Voornaam: Michiel
 Familienaam: Janssens
-Rijksregisternummer: 93.07.19-415.18
-IBAN: 979931544555
-Volledige naam: Amina Janssens
-Rijksregisternummer: 93.07.19-415.18 (ongeldig)
-IBAN: 979931544555 (geldig)
+Rijksregisternummer: 54.04.15-230.94
+IBAN: 979-9315445-55
+Volledige naam: Michiel Janssens
+Rijksregisternummer: 54.04.15-230.94 (geldig)
+IBAN: 979-9315445-55 (geldig)
 ```
 
 **Input:**
 
 ```
-Amina
+Michiel
 Janssens
-93.07.19-415.18
-979931544555
+54.04.15-230.94
+979-9315445-55
 ```
 
 **Expected Output:**
 
 ```
-Volledige naam: Amina Janssens
-93.07.19-415.18 (ongeldig)
-979931544555 (geldig)
+Volledige naam: Michiel Janssens
+54.04.15-230.94 (geldig)
+979-9315445-55 (geldig)
 ```
 
 ---
