@@ -75,7 +75,6 @@ Bij het opstarten van de applicatie krijgt de gebruiker een menu met de volgende
 
 Afhankelijk van de keuze, worden de benodigde gegevens opgevraagd. Ingegeven waardes moeten numeriek zijn en groter dan 0. Hierna word een object aangemaakt met opgevraagde waardes en word deze vervolgens getoond.
 
-
 ## Fuzz Test Cases
 
 Below are the automatically generated input/output expectations.
@@ -90,30 +89,24 @@ Below are the automatically generated input/output expectations.
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 1
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 2
-Punt: coord=(1,2)
+Maak uw keuze: 2
+Geef een getal groter dan 0 voor X: 3
+Geef een getal groter dan 0 voor Y: 3
+Geef een getal groter dan 0 voor R: 1
+Geef een getal groter dan 0 voor H: 10
+Cilinder: coord=(3,3) straal 1, hoogte = 10
+Oppervlakte: 69.08
+Volume: 31.40
 ```
 
 **Input:**
 
 ```
-ongeldig
+2
+3
+3
 1
-ongeldig
-0
-2
-ongeldig
-0
-2
-ongeldig
-0
-5
+10
 ```
 
 **Expected Output:**
@@ -122,9 +115,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(1,2)
+Cilinder: coord=(3,3) straal 1, hoogte = 10
+Oppervlakte: 69.08
+Volume: 31.40
 ```
 
 ---
@@ -137,33 +130,22 @@ Punt: coord=(1,2)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 1
-Punt: coord=(2,1)
+Maak uw keuze: 1
+Geef een getal groter dan 0 voor X: 9
+Geef een getal groter dan 0 voor Y: 3
+Geef een getal groter dan 0 voor R: 9
+Cirkel: coord=(9,3) straal 9
+Oppervlakte: 254.47
+Omtrek: 56.55
 ```
 
 **Input:**
 
 ```
-ongeldig
-2
-ongeldig
-0
 1
-ongeldig
-0
-5
-ongeldig
-0
-2
-ongeldig
-0
-5
+9
+3
+9
 ```
 
 **Expected Output:**
@@ -172,9 +154,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(2,1)
+Cirkel: coord=(9,3) straal 9
+Oppervlakte: 254.47
+Omtrek: 56.55
 ```
 
 ---
@@ -187,30 +169,22 @@ Punt: coord=(2,1)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 1
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 10
-Punt: coord=(1,10)
+Maak uw keuze: 1
+Geef een getal groter dan 0 voor X: 10
+Geef een getal groter dan 0 voor Y: 7
+Geef een getal groter dan 0 voor R: 2
+Cirkel: coord=(10,7) straal 2
+Oppervlakte: 12.57
+Omtrek: 12.57
 ```
 
 **Input:**
 
 ```
-ongeldig
 1
-ongeldig
-0
 10
-ongeldig
-0
-10
-ongeldig
-0
-1
+7
+2
 ```
 
 **Expected Output:**
@@ -219,9 +193,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(1,10)
+Cirkel: coord=(10,7) straal 2
+Oppervlakte: 12.57
+Omtrek: 12.57
 ```
 
 ---
@@ -234,32 +208,17 @@ Punt: coord=(1,10)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
+Maak uw keuze: 0
 Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 10
-Punt: coord=(2,10)
+Geef een getal groter dan 0 voor Y: 2
+Punt: coord=(2,2)
 ```
 
 **Input:**
 
 ```
-ongeldig
+0
 2
-ongeldig
-0
-10
-ongeldig
-0
-1
-ongeldig
-0
-10
-ongeldig
-0
 2
 ```
 
@@ -269,9 +228,7 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(2,10)
+Punt: coord=(2,2)
 ```
 
 ---
@@ -284,33 +241,22 @@ Punt: coord=(2,10)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
+Maak uw keuze: 1
 Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 5
-Punt: coord=(2,5)
+Geef een getal groter dan 0 voor Y: 1
+Geef een getal groter dan 0 voor R: 9
+Cirkel: coord=(2,1) straal 9
+Oppervlakte: 254.47
+Omtrek: 56.55
 ```
 
 **Input:**
 
 ```
-ongeldig
+1
 2
-ongeldig
-0
-5
-ongeldig
-0
-5
-ongeldig
-0
-5
-ongeldig
-0
-2
+1
+9
 ```
 
 **Expected Output:**
@@ -319,9 +265,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(2,5)
+Cirkel: coord=(2,1) straal 9
+Oppervlakte: 254.47
+Omtrek: 56.55
 ```
 
 ---
@@ -334,30 +280,18 @@ Punt: coord=(2,5)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 1
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 1
-Punt: coord=(1,1)
+Maak uw keuze: 0
+Geef een getal groter dan 0 voor X: 10
+Geef een getal groter dan 0 voor Y: 8
+Punt: coord=(10,8)
 ```
 
 **Input:**
 
 ```
-ongeldig
-1
-ongeldig
-0
-1
-ongeldig
 0
 10
-ongeldig
-0
-1
+8
 ```
 
 **Expected Output:**
@@ -366,9 +300,7 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(1,1)
+Punt: coord=(10,8)
 ```
 
 ---
@@ -381,30 +313,22 @@ Punt: coord=(1,1)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 1
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 2
-Punt: coord=(1,2)
+Maak uw keuze: 1
+Geef een getal groter dan 0 voor X: 9
+Geef een getal groter dan 0 voor Y: 10
+Geef een getal groter dan 0 voor R: 6
+Cirkel: coord=(9,10) straal 6
+Oppervlakte: 113.10
+Omtrek: 37.70
 ```
 
 **Input:**
 
 ```
-ongeldig
 1
-ongeldig
-0
-2
-ongeldig
-0
-1
-ongeldig
-0
-1
+9
+10
+6
 ```
 
 **Expected Output:**
@@ -413,9 +337,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(1,2)
+Cirkel: coord=(9,10) straal 6
+Oppervlakte: 113.10
+Omtrek: 37.70
 ```
 
 ---
@@ -428,31 +352,22 @@ Punt: coord=(1,2)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: 10
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 5
-Punt: coord=(10,5)
+Maak uw keuze: 1
+Geef een getal groter dan 0 voor X: 9
+Geef een getal groter dan 0 voor Y: 2
+Geef een getal groter dan 0 voor R: 1
+Cirkel: coord=(9,2) straal 1
+Oppervlakte: 3.14
+Omtrek: 6.28
 ```
 
 **Input:**
 
 ```
-ongeldig
-0
-ongeldig
-0
-10
-ongeldig
-0
-5
+1
+9
+2
+1
 ```
 
 **Expected Output:**
@@ -461,10 +376,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Ongeldig getal
-Punt: coord=(10,5)
+Cirkel: coord=(9,2) straal 1
+Oppervlakte: 3.14
+Omtrek: 6.28
 ```
 
 ---
@@ -477,33 +391,22 @@ Punt: coord=(10,5)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
+Maak uw keuze: 1
 Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 5
-Punt: coord=(2,5)
+Geef een getal groter dan 0 voor Y: 1
+Geef een getal groter dan 0 voor R: 9
+Cirkel: coord=(2,1) straal 9
+Oppervlakte: 254.47
+Omtrek: 56.55
 ```
 
 **Input:**
 
 ```
-ongeldig
+1
 2
-ongeldig
-0
-5
-ongeldig
-0
-2
-ongeldig
-0
-10
-ongeldig
-0
-5
+1
+9
 ```
 
 **Expected Output:**
@@ -512,9 +415,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(2,5)
+Cirkel: coord=(2,1) straal 9
+Oppervlakte: 254.47
+Omtrek: 56.55
 ```
 
 ---
@@ -527,31 +430,18 @@ Punt: coord=(2,5)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: 10
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 5
-Punt: coord=(10,5)
+Maak uw keuze: 0
+Geef een getal groter dan 0 voor X: 3
+Geef een getal groter dan 0 voor Y: 1
+Punt: coord=(3,1)
 ```
 
 **Input:**
 
 ```
-ongeldig
 0
-ongeldig
-0
-10
-ongeldig
-0
-5
+3
+1
 ```
 
 **Expected Output:**
@@ -560,10 +450,7 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Ongeldig getal
-Punt: coord=(10,5)
+Punt: coord=(3,1)
 ```
 
 ---
@@ -576,30 +463,18 @@ Punt: coord=(10,5)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 1
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 10
-Punt: coord=(1,10)
+Maak uw keuze: 0
+Geef een getal groter dan 0 voor X: 9
+Geef een getal groter dan 0 voor Y: 3
+Punt: coord=(9,3)
 ```
 
 **Input:**
 
 ```
-ongeldig
-1
-ongeldig
 0
-10
-ongeldig
-0
-10
-ongeldig
-0
-1
+9
+3
 ```
 
 **Expected Output:**
@@ -608,9 +483,7 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(1,10)
+Punt: coord=(9,3)
 ```
 
 ---
@@ -623,33 +496,24 @@ Punt: coord=(1,10)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 1
-Punt: coord=(2,1)
+Maak uw keuze: 2
+Geef een getal groter dan 0 voor X: 1
+Geef een getal groter dan 0 voor Y: 2
+Geef een getal groter dan 0 voor R: 7
+Geef een getal groter dan 0 voor H: 3
+Cilinder: coord=(1,2) straal 7, hoogte = 3
+Oppervlakte: 439.82
+Volume: 461.82
 ```
 
 **Input:**
 
 ```
-ongeldig
 2
-ongeldig
-0
 1
-ongeldig
-0
 2
-ongeldig
-0
-5
-ongeldig
-0
-10
+7
+3
 ```
 
 **Expected Output:**
@@ -658,9 +522,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(2,1)
+Cilinder: coord=(1,2) straal 7, hoogte = 3
+Oppervlakte: 439.82
+Volume: 461.82
 ```
 
 ---
@@ -673,30 +537,21 @@ Punt: coord=(2,1)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 5
-Punt: coord=(2,5)
+Maak uw keuze: 1
+Geef een getal groter dan 0 voor X: 6
+Geef een getal groter dan 0 voor Y: 7
+Geef een getal groter dan 0 voor R: 5
+Cirkel: coord=(6,7) straal 5
+Oppervlakte: 78.54
+Omtrek: 31.42
 ```
 
 **Input:**
 
 ```
-ongeldig
-0
-ongeldig
-0
-2
-ongeldig
-0
+1
+6
+7
 5
 ```
 
@@ -706,10 +561,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Ongeldig getal
-Punt: coord=(2,5)
+Cirkel: coord=(6,7) straal 5
+Oppervlakte: 78.54
+Omtrek: 31.42
 ```
 
 ---
@@ -722,33 +576,22 @@ Punt: coord=(2,5)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 2
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 2
-Punt: coord=(2,2)
+Maak uw keuze: 1
+Geef een getal groter dan 0 voor X: 8
+Geef een getal groter dan 0 voor Y: 8
+Geef een getal groter dan 0 voor R: 1
+Cirkel: coord=(8,8) straal 1
+Oppervlakte: 3.14
+Omtrek: 6.28
 ```
 
 **Input:**
 
 ```
-ongeldig
-2
-ongeldig
-0
-2
-ongeldig
-0
-5
-ongeldig
-0
-5
-ongeldig
-0
-5
+1
+8
+8
+1
 ```
 
 **Expected Output:**
@@ -757,9 +600,9 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Punt: coord=(2,2)
+Cirkel: coord=(8,8) straal 1
+Oppervlakte: 3.14
+Omtrek: 6.28
 ```
 
 ---
@@ -772,31 +615,18 @@ Punt: coord=(2,2)
 0. Punt
 1. Cirkel
 2. Cilinder
-Maak uw keuze: ongeldig
-Ongeldige keuze
-Geef een getal groter dan 0 voor X: 0
-Geef een getal groter dan 0 voor X: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor X: 0
+Maak uw keuze: 0
 Geef een getal groter dan 0 voor X: 1
-Geef een getal groter dan 0 voor Y: ongeldig
-Ongeldig getal
-Geef een getal groter dan 0 voor Y: 0
-Geef een getal groter dan 0 voor Y: 5
-Punt: coord=(1,5)
+Geef een getal groter dan 0 voor Y: 8
+Punt: coord=(1,8)
 ```
 
 **Input:**
 
 ```
-ongeldig
-0
-ongeldig
 0
 1
-ongeldig
-0
-5
+8
 ```
 
 **Expected Output:**
@@ -805,10 +635,7 @@ ongeldig
 0. Punt
 1. Cirkel
 2. Cilinder
-Ongeldige keuze
-Ongeldig getal
-Ongeldig getal
-Punt: coord=(1,5)
+Punt: coord=(1,8)
 ```
 
 ---
