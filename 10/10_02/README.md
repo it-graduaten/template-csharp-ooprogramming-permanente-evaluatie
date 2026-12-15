@@ -193,3 +193,654 @@ ITZY (kpop)
 In totaal werd er 100000 euro besteed aan artiesten.
 Het budget bedraagt 1000000 euro.
 ```
+
+## Fuzz Test Cases
+
+Below are the automatically generated input/output expectations.
+
+---
+
+### Case 1
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+1
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+1
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
+
+### Case 2
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+1
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+1
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
+
+### Case 3
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+3
+Op welke dag is het optreden? 
+maandag
+Welke artiest zal optreden? 
+Paramore
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+3
+maandag
+Paramore
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
+
+### Case 4
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+2
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+3
+Op welke dag is het optreden? 
+vrijdag
+Welke artiest zal optreden? 
+Chvrches
+OVERZICHT FESTIVAL GROEZROCK
+----------------------------
+Op vrijdag komen volgende artiesten:
+Story of the year (punk rock)
+Yellowcard (alternatieve rock)
+Op zaterdag komen volgende artiesten:
+Against the current (synth pop)
+Thousand foot krutch (Christelijke rock)
+Op zondag komen volgende artiesten:
+Beartooth (metalcore)
+Forever the sickest kids (poppunk)
+In totaal werd er 92500 euro besteed aan artiesten.
+Het budget bedraagt 450000 euro.
+```
+
+**Input:**
+
+```
+2
+3
+vrijdag
+Chvrches
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL GROEZROCK
+----------------------------
+Op vrijdag komen volgende artiesten:
+Story of the year (punk rock)
+Yellowcard (alternatieve rock)
+Op zaterdag komen volgende artiesten:
+Against the current (synth pop)
+Thousand foot krutch (Christelijke rock)
+Op zondag komen volgende artiesten:
+Beartooth (metalcore)
+Forever the sickest kids (poppunk)
+In totaal werd er 92500 euro besteed aan artiesten.
+Het budget bedraagt 450000 euro.
+```
+
+---
+
+### Case 5
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+2
+Op welke dag is het optreden? 
+vrijdag
+Welke artiest zal optreden? 
+Taylor Swift
+Welk genre speelt deze artiest? 
+rock
+Hoeveel kost dit optreden? 1000001
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+2
+vrijdag
+Taylor Swift
+rock
+1000001
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
+
+### Case 6
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+2
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+3
+Op welke dag is het optreden? 
+zondag
+Welke artiest zal optreden? 
+Chvrches
+OVERZICHT FESTIVAL GROEZROCK
+----------------------------
+Op vrijdag komen volgende artiesten:
+Story of the year (punk rock)
+Yellowcard (alternatieve rock)
+Op zaterdag komen volgende artiesten:
+Against the current (synth pop)
+Thousand foot krutch (Christelijke rock)
+Op zondag komen volgende artiesten:
+Beartooth (metalcore)
+Forever the sickest kids (poppunk)
+In totaal werd er 92500 euro besteed aan artiesten.
+Het budget bedraagt 450000 euro.
+```
+
+**Input:**
+
+```
+2
+3
+zondag
+Chvrches
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL GROEZROCK
+----------------------------
+Op vrijdag komen volgende artiesten:
+Story of the year (punk rock)
+Yellowcard (alternatieve rock)
+Op zaterdag komen volgende artiesten:
+Against the current (synth pop)
+Thousand foot krutch (Christelijke rock)
+Op zondag komen volgende artiesten:
+Beartooth (metalcore)
+Forever the sickest kids (poppunk)
+In totaal werd er 92500 euro besteed aan artiesten.
+Het budget bedraagt 450000 euro.
+```
+
+---
+
+### Case 7
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+3
+Op welke dag is het optreden? 
+zondag
+Welke artiest zal optreden? 
+Paramore
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+3
+zondag
+Paramore
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
+
+### Case 8
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+1
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+1
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
+
+### Case 9
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+2
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+1
+OVERZICHT FESTIVAL GROEZROCK
+----------------------------
+Op vrijdag komen volgende artiesten:
+Story of the year (punk rock)
+Yellowcard (alternatieve rock)
+Op zaterdag komen volgende artiesten:
+Against the current (synth pop)
+Thousand foot krutch (Christelijke rock)
+Op zondag komen volgende artiesten:
+Beartooth (metalcore)
+Forever the sickest kids (poppunk)
+In totaal werd er 92500 euro besteed aan artiesten.
+Het budget bedraagt 450000 euro.
+```
+
+**Input:**
+
+```
+2
+1
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL GROEZROCK
+----------------------------
+Op vrijdag komen volgende artiesten:
+Story of the year (punk rock)
+Yellowcard (alternatieve rock)
+Op zaterdag komen volgende artiesten:
+Against the current (synth pop)
+Thousand foot krutch (Christelijke rock)
+Op zondag komen volgende artiesten:
+Beartooth (metalcore)
+Forever the sickest kids (poppunk)
+In totaal werd er 92500 euro besteed aan artiesten.
+Het budget bedraagt 450000 euro.
+```
+
+---
+
+### Case 10
+
+**Complete console output:**
+
+```
+1. pukkelpop
+2. groezrock
+Welk festival kiest u? 
+1
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+Wat wil u doen? 
+1
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+**Input:**
+
+```
+1
+1
+```
+
+**Expected Output:**
+
+```
+1. pukkelpop
+2. groezrock
+1. Toon overzicht
+2. Voeg optreden toe
+3. Verwijder optreden
+OVERZICHT FESTIVAL PUKKELPOP
+----------------------------
+Op vrijdag komen volgende artiesten:
+Paramore (poprock)
+Billie Eilish (electropop)
+Op zaterdag komen volgende artiesten:
+Chvrches (alternatief)
+PRIZM (80's dance)
+Op zondag komen volgende artiesten:
+Silverstein (indie rock)
+ITZY (kpop)
+In totaal werd er 125000 euro besteed aan artiesten.
+Het budget bedraagt 1000000 euro.
+```
+
+---
