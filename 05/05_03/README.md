@@ -19,34 +19,32 @@ Below are the automatically generated input/output expectations.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 2
-Medewerker
-2. Joren
-Eigenaar
-Geef de voornaam: Lovelace
-Geef de familienaam: 11
-Geef het uurloon: Geef het vast inkomen: Joren Lovelace verdient 4260 euro per maand. 2500
-Dit is ook de eigenaar en daarom is het loon hoger.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+1
+Geef de voornaam: 
+Laurens
+Geef de familienaam: 
+Heylen
+Geef het uurloon: 
+17
+Laurens Heylen verdient 2720 euro per maand.
 ```
 
 **Input:**
 
 ```
-2
-Joren
-Lovelace
-11
-2500
+1
+Laurens
+Heylen
+17
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Dit is ook de eigenaar en daarom is het loon hoger.
+Laurens Heylen verdient 2720 euro per maand.
 ```
 
 ---
@@ -56,34 +54,32 @@ Dit is ook de eigenaar en daarom is het loon hoger.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 2
-Medewerker
-2. Mia
-Eigenaar
-Geef de voornaam: Lovelace
-Geef de familienaam: 0
-Geef het uurloon: Geef het vast inkomen: Mia Lovelace verdient 1500 euro per maand. 1500
-Dit is ook de eigenaar en daarom is het loon hoger.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+1
+Geef de voornaam: 
+Marianne
+Geef de familienaam: 
+Claes
+Geef het uurloon: 
+1
+Marianne Claes verdient 160 euro per maand.
 ```
 
 **Input:**
 
 ```
-2
-Mia
-Lovelace
-0
-1500
+1
+Marianne
+Claes
+1
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Dit is ook de eigenaar en daarom is het loon hoger.
+Marianne Claes verdient 160 euro per maand.
 ```
 
 ---
@@ -93,32 +89,35 @@ Dit is ook de eigenaar en daarom is het loon hoger.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Joren
-Eigenaar
-Geef de voornaam: De Smet
-Geef de familienaam: 17
-Geef het uurloon: Joren De Smet verdient 2720 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+2
+Geef de voornaam: 
+Lucie
+Geef de familienaam: 
+Michiels
+Geef het uurloon: 
+11
+Geef het vast inkomen: 
+1500
+Lucie Michiels verdient 3260 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 **Input:**
 
 ```
-1
-Joren
-De Smet
-17
+2
+Lucie
+Michiels
+11
+1500
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Joren De Smet verdient 2720 euro per maand.
+Lucie Michiels verdient 3260 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 ---
@@ -128,32 +127,35 @@ Joren De Smet verdient 2720 euro per maand.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Ada
-Eigenaar
-Geef de voornaam: De Smet
-Geef de familienaam: 1
-Geef het uurloon: Ada De Smet verdient 160 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+2
+Geef de voornaam: 
+Tom
+Geef de familienaam: 
+Troch
+Geef het uurloon: 
+1
+Geef het vast inkomen: 
+2500
+Tom Troch verdient 2660 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 **Input:**
 
 ```
+2
+Tom
+Troch
 1
-Ada
-De Smet
-1
+2500
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Ada De Smet verdient 160 euro per maand.
+Tom Troch verdient 2660 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 ---
@@ -163,32 +165,35 @@ Ada De Smet verdient 160 euro per maand.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Ada
-Eigenaar
-Geef de voornaam: Synaeve
-Geef de familienaam: 17
-Geef het uurloon: Ada Synaeve verdient 2720 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+2
+Geef de voornaam: 
+Pieter
+Geef de familienaam: 
+Van den Bergh
+Geef het uurloon: 
+11
+Geef het vast inkomen: 
+500
+Pieter Van den Bergh verdient 2260 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 **Input:**
 
 ```
-1
-Ada
-Synaeve
-17
+2
+Pieter
+Van den Bergh
+11
+500
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Ada Synaeve verdient 2720 euro per maand.
+Pieter Van den Bergh verdient 2260 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 ---
@@ -198,32 +203,32 @@ Ada Synaeve verdient 2720 euro per maand.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Noor
-Eigenaar
-Geef de voornaam: Synaeve
-Geef de familienaam: 0
-Geef het uurloon: Noor Synaeve verdient 0 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+1
+Geef de voornaam: 
+Kasper
+Geef de familienaam: 
+Huyghe
+Geef het uurloon: 
+17
+Kasper Huyghe verdient 2720 euro per maand.
 ```
 
 **Input:**
 
 ```
 1
-Noor
-Synaeve
-0
+Kasper
+Huyghe
+17
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Noor Synaeve verdient 0 euro per maand.
+Kasper Huyghe verdient 2720 euro per maand.
 ```
 
 ---
@@ -233,34 +238,35 @@ Noor Synaeve verdient 0 euro per maand.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 2
-Medewerker
-2. Ada
-Eigenaar
-Geef de voornaam: Peeters
-Geef de familienaam: 25
-Geef het uurloon: Geef het vast inkomen: Ada Peeters verdient 5500 euro per maand. 1500
-Dit is ook de eigenaar en daarom is het loon hoger.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+2
+Geef de voornaam: 
+Willem
+Geef de familienaam: 
+Diallo
+Geef het uurloon: 
+17
+Geef het vast inkomen: 
+500
+Willem Diallo verdient 3220 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 **Input:**
 
 ```
 2
-Ada
-Peeters
-25
-1500
+Willem
+Diallo
+17
+500
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Dit is ook de eigenaar en daarom is het loon hoger.
+Willem Diallo verdient 3220 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 ---
@@ -270,32 +276,35 @@ Dit is ook de eigenaar en daarom is het loon hoger.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Noor
-Eigenaar
-Geef de voornaam: Synaeve
-Geef de familienaam: 25
-Geef het uurloon: Noor Synaeve verdient 4000 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+2
+Geef de voornaam: 
+Tim
+Geef de familienaam: 
+Smets
+Geef het uurloon: 
+25
+Geef het vast inkomen: 
+0
+Tim Smets verdient 4000 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 **Input:**
 
 ```
-1
-Noor
-Synaeve
+2
+Tim
+Smets
 25
+0
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Noor Synaeve verdient 4000 euro per maand.
+Tim Smets verdient 4000 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 ---
@@ -305,34 +314,32 @@ Noor Synaeve verdient 4000 euro per maand.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 2
-Medewerker
-2. Joren
-Eigenaar
-Geef de voornaam: Lovelace
-Geef de familienaam: 0
-Geef het uurloon: Geef het vast inkomen: Joren Lovelace verdient 0 euro per maand. 0
-Dit is ook de eigenaar en daarom is het loon hoger.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+1
+Geef de voornaam: 
+Sven
+Geef de familienaam: 
+Verschueren
+Geef het uurloon: 
+1
+Sven Verschueren verdient 160 euro per maand.
 ```
 
 **Input:**
 
 ```
-2
-Joren
-Lovelace
-0
-0
+1
+Sven
+Verschueren
+1
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Dit is ook de eigenaar en daarom is het loon hoger.
+Sven Verschueren verdient 160 euro per maand.
 ```
 
 ---
@@ -342,32 +349,32 @@ Dit is ook de eigenaar en daarom is het loon hoger.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Noor
-Eigenaar
-Geef de voornaam: Lovelace
-Geef de familienaam: 17
-Geef het uurloon: Noor Lovelace verdient 2720 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+1
+Geef de voornaam: 
+Christiaan
+Geef de familienaam: 
+Jansen
+Geef het uurloon: 
+0
+Christiaan Jansen verdient 0 euro per maand.
 ```
 
 **Input:**
 
 ```
 1
-Noor
-Lovelace
-17
+Christiaan
+Jansen
+0
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Noor Lovelace verdient 2720 euro per maand.
+Christiaan Jansen verdient 0 euro per maand.
 ```
 
 ---
@@ -377,34 +384,32 @@ Noor Lovelace verdient 2720 euro per maand.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 2
-Medewerker
-2. Ada
-Eigenaar
-Geef de voornaam: Lovelace
-Geef de familienaam: 25
-Geef het uurloon: Geef het vast inkomen: Ada Lovelace verdient 5500 euro per maand. 1500
-Dit is ook de eigenaar en daarom is het loon hoger.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+1
+Geef de voornaam: 
+Lieve
+Geef de familienaam: 
+De Backer
+Geef het uurloon: 
+11
+Lieve De Backer verdient 1760 euro per maand.
 ```
 
 **Input:**
 
 ```
-2
-Ada
-Lovelace
-25
-1500
+1
+Lieve
+De Backer
+11
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Dit is ook de eigenaar en daarom is het loon hoger.
+Lieve De Backer verdient 1760 euro per maand.
 ```
 
 ---
@@ -414,32 +419,35 @@ Dit is ook de eigenaar en daarom is het loon hoger.
 **Complete console output:**
 
 ```
-Kies een medewerker:
-1. 1
-Medewerker
-2. Joren
-Eigenaar
-Geef de voornaam: De Smet
-Geef de familienaam: 0
-Geef het uurloon: Joren De Smet verdient 0 euro per maand.
+Kies een optie:
+1. Medewerker
+2. Eigenaar
+2
+Geef de voornaam: 
+Eddy
+Geef de familienaam: 
+Dierickx
+Geef het uurloon: 
+1
+Geef het vast inkomen: 
+500
+Eddy Dierickx verdient 660 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 **Input:**
 
 ```
+2
+Eddy
+Dierickx
 1
-Joren
-De Smet
-0
+500
 ```
 
 **Expected Output:**
 
 ```
-Kies een medewerker:
-Medewerker
-Eigenaar
-Joren De Smet verdient 0 euro per maand.
+Eddy Dierickx verdient 660 euro per maand. Dit is ook de eigenaar en daarom is het loon hoger.
 ```
 
 ---
